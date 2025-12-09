@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "JAWABANQUIZ", "JAWABANQUIZ\JAWABANQUIZ.dtproj", "{D1CB02EA-4990-8BE5-E9D9-254B0E495904}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D1CB02EA-4990-8BE5-E9D9-254B0E495904}.Development|Default.ActiveCfg = Development
+		{D1CB02EA-4990-8BE5-E9D9-254B0E495904}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {328939F7-2F81-4DA4-B658-EAF9F6B21894}
+	EndGlobalSection
+EndGlobal
